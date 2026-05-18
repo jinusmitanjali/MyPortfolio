@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smitanjali Moharana | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </nav>
+     <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Smitanjali Moharana</span></h1>
+
+            <h2 id="typing"></h2>
+
+            <p>
+                Passionate Java Full Stack Developer skilled in Java,
+                Spring Boot, React, MySQL, and REST APIs.
+            </p>
+
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+    </section>
+     <!-- About -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-box">
+            <p>
+                Motivated Full Stack Developer with hands-on experience in building
+                responsive web applications using Java, Spring Boot, React,
+                HTML, CSS, JavaScript, and REST APIs.
+            </p>
+        </div>
+    </section>
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">Java</div>
+            <div class="skill-card">Spring Boot</div>
+            <div class="skill-card">React JS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">MongoDB</div>
+            <div class="skill-card">REST API</div>
+            <div class="skill-card">Git & GitHub</div>
+        </div>
+    </section>
+     <!-- Projects -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Employee Management System</h3>
+
+                <p>
+                    Java + MySQL project with CRUD operations and JDBC.
+                </p>
+
+                <button onclick="projectAlert('Employee Management System')">
+                    View Details
+                </button>
+            </div>
+             <div class="project-card">
+                <h3>Learning Management System</h3>
+
+                <p>
+                    MERN stack based LMS platform with authentication.
+                </p>
+
+                <button onclick="projectAlert('Learning Management System')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="project-card">
+                <h3>Double Quiz Player</h3>
+
+                <p>
+                    Interactive quiz game using HTML, CSS, and JavaScript.
+                </p>
+                 <button onclick="projectAlert('Double Quiz Player')">
+                    View Details
+                </button>
+            </div>
+
+        </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-box">
+            <p><i class="fa-solid fa-phone"></i> +91 8342967990</p>
+            <p><i class="fa-solid fa-envelope"></i> smsmitanjali@gmail.com</p>
+
+            <div class="social-icons">
+                <a href="https://github.com/jinusmitanjali" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/smitanjali-moharana-b02731228/" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Smitanjali Moharana | Java Full Stack Developer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
